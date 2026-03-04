@@ -1,0 +1,172 @@
+body {
+    background: linear-gradient(to bottom, #015aff, #8ac9fc, #c1e3ff);
+    color: #000f45;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh; /* Garante que o fundo cubra a tela toda */
+
+}
+
+/* Criamos uma classe universal para centralizar tudo */
+.centralizar {
+    max-width: 1200px;
+    margin: 0 auto;    /* O segredo para centralizar: margem automática nas laterais */
+    padding: 0 20px;   /* Respiro para não colar na borda em celulares */
+    
+}
+.centralizar img{
+    
+    justify-content: center; /* Centraliza o conjunto no meio da página */
+    align-items: center;    /* Alinha a logo e o texto no meio (altura) */
+    margin-bottom: 5px;    /* Espaço para o parágrafo abaixo */
+
+}
+.logo{
+    width: 500px;
+    height: auto;
+}
+main{
+    border-bottom: 2px solid #cce8ff;
+}
+header {
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 2px solid #8ac9fc;
+}
+
+header h1 {
+    color: #000f45;
+    font-size: 35px;
+    margin-bottom: 0px;
+    
+}
+
+
+header p {
+    color: white;
+}
+.centralizar h3{
+    text-align: center;
+
+}
+
+/* Menu de Navegação */
+.menu-topo {
+    background-color: white;
+    width: 100%;
+    padding: 15px 0;
+    border-radius: 10PX;
+    
+
+}
+
+.menu-topo ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.menu-topo li {
+    margin: 0 20px;
+}
+
+.menu-topo a {
+    text-decoration: none;
+    color: #00005e;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.menu-topo a:hover {
+    color: #2a9bf8;
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+    border-color: #e0f5ff;
+    transform: translateY(-10px) scale(1.02);
+}
+
+/* Seções de Conteúdo */
+.container, .servicos-destaque {
+    text-align: center;
+    margin-bottom: 50px;
+    padding: 40px 0;
+}
+
+
+.btn-contato {
+    background-color: #ffffff; /* Branco destaca mais no azul */
+    color: #015aff;
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: transform 0.2s;
+}
+
+.btn-contato:hover {
+    transform: scale(1.05);
+}
+
+/* Isso afetará apenas a div que tem a classe 'sobre-nos' */
+.sobre-nos {
+    margin-top: 30px;
+   
+    text-align: left; /* Se quiser o texto alinhado à esquerda nesta seção */
+}
+
+/* Você também pode estilizar os elementos dentro dela especificamente */
+.sobre-nos h3 {
+    color: #000f45;
+    font-size: 28px;
+    
+    padding-left: 15px;
+}
+
+.sobre-nos p {
+    line-height: 1.8; /* Melhora a leitura do texto longo */
+    color: #000f45;
+}
+
+.servicos-imagem{
+   display: flex;          /* Coloca as imagens em linha */
+    justify-content: center; /* Centraliza o grupo de imagens */
+    align-items: center;    /* Alinha todas pela mesma altura */
+    gap: 30px;              /* AQUI ESTÁ O SEGREDO: cria 30px de espaço entre cada imagem */
+    flex-wrap: wrap;        /* Permite que as imagens desçam se a tela for pequena (celular) */
+    padding: 20px;
+   
+}
+    
+
+.servicos-imagem img{
+    
+    max-width: 350%; /* Ajuste esse valor para o tamanho que você quer que cada foto tenha */
+    height: 200px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 400px; /* Faz a imagem respeitar o tamanho do container */
+    object-fit: cover;  /* Corta a imagem para preencher o espaço sem esticar */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+}
+.servicos-imagem img:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+    border-color: #e0f5ff;
+    transform: translateY(-10px) scale(1.02);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+footer{
+    text-align: center;
+    width: auto;
+
+}
